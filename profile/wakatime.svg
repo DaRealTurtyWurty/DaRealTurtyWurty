@@ -998,7 +998,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Java - 3,140 hrs 44 mins
+        Java - 3,141 hrs 16 mins
       </text>
     </g>
   
@@ -1033,7 +1033,7 @@
     <g transform="translate(230, 75)">
       <circle cx="5" cy="6" r="5" fill="#292929" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JSON - 66 hrs 11 mins
+        JSON - 66 hrs 12 mins
       </text>
     </g>
   
