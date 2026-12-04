@@ -33,11 +33,11 @@
 ### Latest Youtube Videos
 
 <!-- YOUTUBE:START -->
+- [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Chemical Reactor](https://www.youtube.com/watch?v=Kyu4lYvKrvw)
 - [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Multiblocks &lpar;again&rpar;](https://www.youtube.com/watch?v=djVkoXWI0Bc)
 - [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Multiblocks &lpar;again&rpar;](https://www.youtube.com/watch?v=wqynUMwE1Lk)
 - [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Steam Generator](https://www.youtube.com/watch?v=3qTo8C8CptY)
 - [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Steam Boiler](https://www.youtube.com/watch?v=lQl6uAxQNsI)
-- [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Blast Furnace](https://www.youtube.com/watch?v=U10jpwev34k)
 <!-- YOUTUBE:END -->
 
 ### Recent Github Activity
