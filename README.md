@@ -33,11 +33,11 @@
 ### Latest Youtube Videos
 
 <!-- YOUTUBE:START -->
+- [Developing a Minecraft Modding IDE &lpar;Railroad&rpar; - NBT Viewer](https://www.youtube.com/watch?v=KDbXUeI7bc0)
 - [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Chemical Reactor](https://www.youtube.com/watch?v=B68tZJeaRmM)
 - [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Chemical Reactor](https://www.youtube.com/watch?v=Kyu4lYvKrvw)
 - [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Multiblocks &lpar;again&rpar;](https://www.youtube.com/watch?v=djVkoXWI0Bc)
 - [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Multiblocks &lpar;again&rpar;](https://www.youtube.com/watch?v=wqynUMwE1Lk)
-- [Developing Industria &lpar;Minecraft Tech Mod&rpar; - Steam Generator](https://www.youtube.com/watch?v=3qTo8C8CptY)
 <!-- YOUTUBE:END -->
 
 ### Recent Github Activity
